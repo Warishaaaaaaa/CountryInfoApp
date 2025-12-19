@@ -26,21 +26,19 @@ The app also supports **offline handling** and **recent search history** to enha
 
 ---
 
-## 🖼️ Screenshots
-
-> All screenshots are placed inside the **Screenshots/** folder in the root directory.
+## Screenshots
 
 ### Home Screen
-![Home Screen](Screenshots/home.jpeg)
+<img src="Screenshots/home.jpeg" width="300"/>
 
-### Country Details Screen
-![Country Details](Screenshots/country_details.jpeg)
+### Country Details
+<img src="Screenshots/country_details.jpeg" width="300"/>
 
 ### Recent Searches
-![Recent Searches](Screenshots/recent_searches.jpeg)
+<img src="Screenshots/recent_searches.jpeg" width="300"/>
 
-### Offline Access
-![Offline Mode](Screenshots/offline.jpeg)
+### Offline Mode
+<img src="Screenshots/offline.jpeg" width="300"/>
 
 ---
 
