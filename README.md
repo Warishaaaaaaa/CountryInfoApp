@@ -86,6 +86,7 @@ The app also supports **offline handling** and **recent search history** to enha
 ## 👩‍🎓 Author
 
 Warisha Amjad  
+Malaika Iman
 
 
 
